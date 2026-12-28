@@ -2,20 +2,15 @@
 
 ## Supported Versions
 
-Use this section to tell people about which versions of your project are
-currently being supported with security updates.
-
-| Version | Supported          |
-| ------- | ------------------ |
-| 5.1.x   | :white_check_mark: |
-| 5.0.x   | :x:                |
-| 4.0.x   | :white_check_mark: |
-| < 4.0   | :x:                |
+Security fixes go to the latest version on the default branch. Older versions are not patched.
 
 ## Reporting a Vulnerability
 
-Use this section to tell people how to report a vulnerability.
+Please do not open a public issue for a security problem.
 
-Tell them where to go, how often they can expect to get an update on a
-reported vulnerability, what to expect if the vulnerability is accepted or
-declined, etc.
+1. Open the **Security** tab of the affected repository and choose **Report a vulnerability**. Only the maintainers can see the report.
+2. Include the affected version or commit, the steps to reproduce, and the impact.
+3. You can expect an initial response within 48 hours.
+4. We will keep you updated, and publish an advisory once a fix is available. If we decline the report, we will explain why.
+
+Thank you for helping keep CLIuno secure.
